@@ -1,0 +1,105 @@
+<!-- Category CRUD -->
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Categories</h2>
+    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#categoryModal">Add Category</button>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table table-striped align-middle">
+      <thead class="table-light">
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Logo</th>
+          <th class="text-end">Actions</th>
+        </tr>
+      </thead>
+      <tbody id="categoryTableBody">
+        <tr *ngFor="let c of categories()">
+          <td>{{ c.categoryId }}</td>
+          <td>{{ c.categoryName }}</td>
+          <td>
+            <img [src]="c.categoryLogo || 'assets/placeholder.png'" alt="logo" class="img-thumbnail" style="width:64px;height:64px;object-fit:cover;">
+          </td>
+          <td class="text-end">
+            <button class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#categoryViewModal" (click)="onView(c)">View</button>
+            <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#categoryModal" (click)="onEdit(c)">Edit</button>
+            <button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#categoryDeleteModal" (click)="onPrepareDelete(c.categoryId)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Add / Edit Modal -->
+<div class="modal fade" id="categoryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <form class="modal-content" id="categoryForm" (ngSubmit)="saveCategory()" #categoryNgForm="ngForm" novalidate>
+      <div class="modal-header">
+        <h5 class="modal-title">Add / Edit Category</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="categoryId" name="categoryId" [(ngModel)]="categoryForm.categoryId" />
+        <div class="mb-3">
+          <label for="categoryName" class="form-label">Category Name</label>
+          <input type="text" id="categoryName" name="categoryName" class="form-control" maxlength="100" required [(ngModel)]="categoryForm.categoryName">
+        </div>
+
+        <div class="mb-3">
+          <label for="categoryLogo" class="form-label">Category Logo (URL)</label>
+          <input type="url" id="categoryLogoUrl" name="categoryLogo" class="form-control" placeholder="https://..." [(ngModel)]="categoryForm.categoryLogo">
+          <small class="text-muted">Provide an image URL. File uploads require server handling.</small>
+        </div>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="submit" class="btn btn-primary" data-bs-dismiss="modal">Save Category</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- View Modal -->
+<div class="modal fade" id="categoryViewModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Category Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <dl class="row">
+          <dt class="col-4">ID</dt><dd class="col-8">{{ viewModel?.categoryId }}</dd>
+          <dt class="col-4">Name</dt><dd class="col-8">{{ viewModel?.categoryName }}</dd>
+          <dt class="col-4">Logo</dt>
+          <dd class="col-8"><img id="viewCategoryLogo" [src]="viewModel?.categoryLogo || 'assets/placeholder.png'" alt="logo" class="img-fluid" style="max-width:150px;"></dd>
+        </dl>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-primary" data-bs-target="#categoryModal" data-bs-toggle="modal">Edit</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="categoryDeleteModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body">
+        <h5 class="mb-3">Delete Category</h5>
+        <p>Are you sure you want to delete this category? This action cannot be undone.</p>
+        <input type="hidden" id="deleteCategoryId" [value]="categoryForm.categoryId">
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button class="btn btn-danger" id="confirmDeleteCategory" (click)="deleteCategory()" data-bs-dismiss="modal">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>

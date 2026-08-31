@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|d:\\ecomapiaspdotnet\\productmanagementaspapi\\productmanagementaspapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|solutionrelative:productmanagementaspapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|d:\\ecomapiaspdotnet\\productmanagementaspapi\\productmanagementaspapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|solutionrelative:productmanagementaspapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|d:\\ecomapiaspdotnet\\productmanagementaspapi\\productmanagementaspapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|solutionrelative:productmanagementaspapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|d:\\ecomapiaspdotnet\\productmanagementaspapi\\productmanagementaspapi\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|solutionrelative:productmanagementaspapi\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|d:\\ecomapiaspdotnet\\productmanagementaspapi\\productmanagementaspapi\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|solutionrelative:productmanagementaspapi\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|d:\\ecomapiaspdotnet\\productmanagementaspapi\\productmanagementaspapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|solutionrelative:productmanagementaspapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|d:\\ecomapiaspdotnet\\productmanagementaspapi\\productmanagementaspapi\\models\\ecommdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60A3E705-5E96-8A65-CCC6-BAC926D9DAF6}|productManagementASPApi\\productManagementASPApi.csproj|solutionrelative:productmanagementaspapi\\models\\ecommdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "productManagementASPApi\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "productManagementASPApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T20:20:36.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "productManagementASPApi\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "productManagementASPApi\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T18:58:31.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "productManagementASPApi\\Models\\ProductModel.cs",
+              "ToolTip": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Models\\ProductModel.cs",
+              "RelativeToolTip": "productManagementASPApi\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAxwBMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T16:57:00.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryModel.cs",
+              "DocumentMoniker": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Models\\CategoryModel.cs",
+              "RelativeDocumentMoniker": "productManagementASPApi\\Models\\CategoryModel.cs",
+              "ToolTip": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Models\\CategoryModel.cs",
+              "RelativeToolTip": "productManagementASPApi\\Models\\CategoryModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T16:43:08.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Program.cs",
+              "RelativeDocumentMoniker": "productManagementASPApi\\Program.cs",
+              "ToolTip": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Program.cs",
+              "RelativeToolTip": "productManagementASPApi\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwCoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T16:32:59.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\appsettings.json",
+              "RelativeDocumentMoniker": "productManagementASPApi\\appsettings.json",
+              "ToolTip": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\appsettings.json",
+              "RelativeToolTip": "productManagementASPApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-22T16:27:07.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EcommDBContext.cs",
+              "DocumentMoniker": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Models\\EcommDBContext.cs",
+              "RelativeDocumentMoniker": "productManagementASPApi\\Models\\EcommDBContext.cs",
+              "ToolTip": "D:\\EcomApiASPDOTNET\\productManagementASPApi\\productManagementASPApi\\Models\\EcommDBContext.cs",
+              "RelativeToolTip": "productManagementASPApi\\Models\\EcommDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-22T15:47:24.779Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

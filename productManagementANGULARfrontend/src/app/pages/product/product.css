@@ -1,0 +1,7 @@
+/* Small tweaks for product thumbnails and responsive layout */
+.table td, .table th { vertical-align: middle; }
+@media (max-width: 576px) {
+	.table thead { display: none; }
+	.table tbody td { display: block; width: 100%; }
+	.table tbody td::before { font-weight: 600; content: attr(data-label); display: inline-block; width: 120px; }
+}

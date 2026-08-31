@@ -1,0 +1,8 @@
+/* Small tweaks for category thumbnails and responsive layout */
+.img-thumbnail { width: 64px; height: 64px; object-fit: cover; }
+.table td, .table th { vertical-align: middle; }
+@media (max-width: 576px) {
+	.table thead { display: none; }
+	.table tbody td { display: block; width: 100%; }
+	.table tbody td::before { font-weight: 600; content: attr(data-label); display: inline-block; width: 120px; }
+}
